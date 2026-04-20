@@ -1,0 +1,16 @@
+timestamp,doc_type,confidence,duplicate_score,date,document_number,tax_id,total_amount,party_name,raw_text
+2026-04-13T06:52:14,invoice,0.3569,0.0,12.03.2026,INV-1001,123456789012,125000.0,Smart Trade LLP BIN 123456789012 Total 125000 KZT,Invoice No INV-1001 Date 12.03.2026 Supplier Smart Trade LLP BIN 123456789012 Total 125000 KZT
+2026-04-13T06:52:19,invoice,0.3415,0.0979,10.02.2026,44,990101400555,56000.0,Office Systems LLP,"
+Счет на оплату № 44
+от 10.02.2026
+Поставщик: Office Systems LLP
+БИН 990101400555
+Итого 56000 KZT
+"
+2026-04-13T12:41:45,invoice,0.3415,1.0,10.02.2026,44,990101400555,56000.0,Office Systems LLP,"
+Счет на оплату № 44
+от 10.02.2026
+Поставщик: Office Systems LLP
+БИН 990101400555
+Итого 56000 KZT
+"

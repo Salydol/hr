@@ -1,0 +1,14 @@
+streamlit
+pandas
+openpyxl
+python-docx
+docxtpl
+PyMuPDF
+pdf2image
+pytesseract
+Pillow
+scikit-learn
+rapidfuzz
+docx2pdf
+fpdf2
+pytest

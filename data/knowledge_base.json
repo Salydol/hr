@@ -1,0 +1,31 @@
+{
+  "document_rules": {
+    "invoice": [
+      "must_have_date",
+      "must_have_document_number",
+      "should_have_total_amount"
+    ],
+    "receipt": [
+      "must_have_date",
+      "should_have_total_amount"
+    ],
+    "contract": [
+      "must_have_date",
+      "must_have_document_number",
+      "should_have_total_amount"
+    ],
+    "resume": [
+      "detect_skills",
+      "optional_document_number"
+    ],
+    "other": []
+  },
+  "entities_supported": [
+    "date",
+    "document_number",
+    "tax_id",
+    "total_amount",
+    "party_name",
+    "skills"
+  ]
+}
